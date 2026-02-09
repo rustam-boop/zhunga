@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Дженга Вопросы — игровая платформа</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <header class="hero">
+      <div class="hero-text">
+        <p class="kicker">Игровая платформа</p>
+        <h1>Дженга Вопросы</h1>
+        <p class="subtitle">
+          Доставай брусок нужного цвета в Дженге и отвечай на вопрос из соответствующей категории.
+        </p>
+      </div>
+      <div class="hero-card" aria-label="Инструкция игры">
+        <h2>Как играть в Дженгу</h2>
+        <ol>
+          <li>Достань брусок в настоящей башне.</li>
+          <li>Выбери его цвет на сайте.</li>
+          <li>Ответь на вопрос из категории цвета.</li>
+        </ol>
+        <button id="next-question" class="ghost">Случайный вопрос</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel question-panel">
+        <div class="panel-header">
+          <h2>Вопрос</h2>
+          <div class="chip" id="current-category">Категория не выбрана</div>
+        </div>
+        <div class="question-card">
+          <p id="question-text">Нажми на цвет, чтобы получить вопрос.</p>
+          <div class="question-actions">
+            <button id="mark-answered" class="primary" disabled>Ответили</button>
+            <button id="new-question" class="ghost" disabled>Другой вопрос</button>
+            <button id="random-question" class="ghost">Случайный вопрос</button>
+          </div>
+        </div>
+        <div class="panel-footer">
+          <p class="hint">Можно редактировать вопросы в файле <code>app.js</code>.</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Цвета и категории</h2>
+          <p class="subnote">Нажми на цвет, чтобы достать палочку.</p>
+        </div>
+        <div id="color-grid" class="color-grid" aria-label="Выбор цвета"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Сделано для вашей игры. Меняй категории и вопросы как удобно.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
